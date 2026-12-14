@@ -106,52 +106,52 @@ downloader = Téléchargements
 
 # UI Actions & Buttons
 add_to_favorites = Ajouter au Favoris
-remove_from_favorites = Supprimer Des Favoris
+remove_from_favorites = Supprimer des Favoris
 dont_recommend = Ne plus recommander
 add_to_queue = Ajouter à la file d'attente
 play_next = Lire ensuite
-add_to_playlist = Ajouter a la playlist
-remove_from_playlist = Supprimer De La Playlist
-start_radio = Lancer La Radio
+add_to_playlist = Ajouter à la playlist
+remove_from_playlist = Supprimer de la Playlist
+start_radio = Lancer la Radio
 radio_starting = Lancement de la radio…
 radio_empty = Aucun titre similaire trouvé
 radio_failed = Impossible de lancer la radio
 remove_from_queue = Retirer de la file d'attente
 downloading = Téléchargement…
-downloading_progress = Downloading { $done } / { $total }
+downloading_progress = Téléchargement de { $done } / { $total }
 more_actions_for = Plus d'actions pour { $name }
 share_musicbrainz = Partager (MusicBrainz)
 share_link_copied = Lien MusicBrainz copié
 delete = Supprimer
 delete_from_device = Supprimer de l'appareil
 delete_song = Supprimer le son
-delete_album = Supprimer L'album
+delete_album = Supprimer l'album
 add_all_to_queue = Ajouter tout à la file d'attente
-add_all_to_playlist = Ajouter a la playlist
+add_all_to_playlist = Ajouter à la playlist
 select_all = Tout sélectionner
 select_all_tracks = Sélectionner toutes les pistes
 deselect_all_tracks = Désélectionner toutes les pistes
 remove_from_cache = Supprimer du cache
-create = Crée
+create = Créer
 save = Sauvegarder
 enabled = Activé
 disabled = Désactivé
-play = Lecture
+play = Lire
 shuffle = Aléatoire
 
 # Navigation & Headers
-tracks = Tracks
+tracks = Chansons
 albums = Albums
 artists = Artiste
 all_albums = Tout les Albums
 your_library = Votre Librairie
-listening_logs = Logs D'écoute
+listening_logs = Logs d'écoute
 browse_genres = Parcourir les genres
-top_artists = Top Artists
+top_artists = Top Artistes
 new_releases = Nouvelle Sortie
 
 # Navigation Buttons
-up_next = A suivre
+up_next = À suivre
 lyrics = Paroles
 track_version = Version
 track_version_song = Titre
@@ -162,17 +162,17 @@ music_video = Clip vidéo
 loading_lyrics = Chargement des Paroles...
 lyrics_not_found = Paroles non trouvée
 instrumental_break = Instrumental
-no_previous_songs = Aucun sons ne suit
+no_previous_songs = Aucune musique précédente
 playlist_tracks_added =
     { $count ->
-        [one] Added { $count } track to { $playlist }
-       *[other] Added { $count } tracks to { $playlist }
+        [one] Ajouté une chanson à { $playlist }
+       *[other] Ajouté { $count } chansons à { $playlist }
     }
-playlist_already_holds = { $playlist } already has these tracks
+playlist_already_holds = { $playlist } a déjà ces chansons
 playlist_track_count =
     { $count ->
-        [one] { $count } track
-       *[other] { $count } tracks
+        [one] { $count } chanson
+       *[other] { $count } chansons
     }
 playlist_folder_count =
     { $count ->
@@ -197,63 +197,63 @@ showcase_song_count =
     }
 
 # Modal Titles
-add_playlist = Add playlist
-create_new_playlist = Crée une nouvelle Playlist
+add_playlist = Ajouter une playlist
+create_new_playlist = Créer une nouvelle Playlist
 playlist_name_placeholder = Nom de la Playlist
 playlist_name_input = Nom de la Playlist
 browser_sign_in_needs_host = La connexion via le navigateur nécessite un accès à l'hôte. Exécutez la commande ci-dessous et redémarrez kopuz.
 browser_playback_needs_host = La lecture s'exécute dans un navigateur sur l'hôte, auquel ce Flatpak n'a pas encore accès. Exécutez la commande ci-dessous et redémarrez kopuz.
-experimental = experimental
-sponsored = sponsored
-copy = Copy
-media_server = Media Server
+experimental = expérimental
+sponsored = sponsorisé
+copy = Copier
+media_server = Serveur multimédia
 saved_servers = Serveurs enregistrés
 switch_to_server = Changer
 active_server = Actif
 no_saved_servers = Aucun serveur enregistré
 jellyfin = Jellyfin
 subsonic = Subsonic
-custom_manual = Custom (manual API)
-server_name_optional = Serveur Nom (optional)
+custom_manual = Personnalisé (API manuelle)
+server_name_optional = Nom du serveur (optionnel)
 server_url_placeholder = http://localhost:8096
 subsonic_url_placeholder = http://localhost:4533
 nextcloud_url_placeholder = https://cloud.example.com
-nextcloud_help = Point this at your Nextcloud, then sign in with an app password. Your music folders are picked after it connects.
+nextcloud_help = Pointez ceci vers votre Nextcloud, puis connectez vous avez un mot de passe d'application. Vos dossiers de musique sont syncronisés après la connexion.
 apple_music_storefront = Storefront
-apple_music_language = Language
-apple_music_paste_token = Paste a media-user-token instead
+apple_music_language = Langue
+apple_music_paste_token = Collez un media-user-token à la place
 apple_music_token = Media user token
-spotify_client_id = Client ID
-spotify_client_id_help = Create an app at developer.spotify.com, add http://127.0.0.1:8898/callback as its redirect URI, and paste its Client ID here. Playback needs a Premium account.
+spotify_client_id = ID Client
+spotify_client_id_help = Créez une application à developer.spotify.com, ajoutez http://127.0.0.1:8898/callback comme URI de redirection, et collez son ID Client ici. Playback nécessite un compte Premium.
 change = Changer
 heart_track_to_add = Ajoutez ce morceau aux favoris pendant la lecture pour l’ajouter ici.
-heart_track_to_add_server = Ajoutez ce morceau aux favoris pendant la lecture pour l’ajouter ici et syncronisée le au Serveur.
+heart_track_to_add_server = Ajoutez ce morceau aux favoris pendant la lecture pour l’ajouter ici et le synchroniser au Serveur.
 
 # Search & Placeholders
-search_placeholder = Chercher Des Artistes , albums ou tracks..
-quick_search_placeholder = Tapez pour rechercher, Entrée pour lire…
-no_results_found = Aucun Résultat pour "{ $query }"
-listenbrainz_token_placeholder = Entrez vous token ListenBrainz 
+search_placeholder = Chercher Des Artistes, albums ou chansons..
+quick_search_placeholder = Tapez pour rechercher, Tapez entrée pour lire…
+no_results_found = Aucun résultat pour "{ $query }"
+listenbrainz_token_placeholder = Entrez votre token ListenBrainz
 
 # Empty States
-album_not_found = Album non trouver
+album_not_found = Album non trouvé
 artist_not_found = Artiste introuvable
 artist_load_failed = Impossible de charger cet artiste : { $error }
-playlist_not_found = Playlist non trouver
-no_playlists_found = No playlists non trouver
-playlist_folder_missing = This folder no longer exists.
-no_playlists_yet = Aucune playlist pour l'instant ? Ajouter en une avec des sons de votre librairie!
-add_music_to_get_started = Ajouter une musique pour commencer.
+playlist_not_found = Playlist non trouvée
+no_playlists_found = Aucune playlist trouvée
+playlist_folder_missing = Ce dossier n'existe plus.
+no_playlists_yet = Aucune playlist pour l'instant ? Ajoutez en une avec des sons de votre librairie !
+add_music_to_get_started = Ajoutez une musique pour commencer.
 
 # Data Labels
 title = Titre
-time = Temp
+time = Temps
 genre = Genre
 plays = écoutes
 track_count =
     { $count ->
-        [one] { $count } track
-       *[other] { $count } tracks
+        [one] { $count } chanson
+       *[other] { $count } chansons
     }
 album_count =
     { $count ->
@@ -269,36 +269,36 @@ songs = sons
 min = Minute
 
 # Error Messages
-invalid_server_url = URL Serveur Invalid
+invalid_server_url = URL Serveur invalide
 server_name_required = Le nom du serveur est requis
-username_and_password_required = Nom d'utilisateur Et Mot de passe Réquis !
-login_failed = Connexion fail: { $error }
+username_and_password_required = Nom d'utilisateur Et mot de passe requis !
+login_failed = Erreur de connexion: { $error }
 apple_music_storefront_required = Saisissez un identifiant de boutique Apple Music.
 apple_music_token_required = Saisissez votre media-user-token Apple Music, ou connectez-vous via le navigateur.
 spotify_client_id_required = Saisissez le Client ID de votre application Spotify (à créer sur developer.spotify.com).
 signin_failed = Échec de la connexion : { $error }
-error_server_not_configured = Serveur non configurée ou credential manquant
+error_server_not_configured = Serveur non configuré ou credential manquant
 error_fetch_songs = Échec de récupération des morceaux de l’album '{ $album_id }': { $error }
-unsupported_provider = { $service } Est configurée , mes cette page n'est pas disponible pour le provider
+unsupported_provider = { $service } Est configuré, mais cette page n'est pas disponible pour le provider
 unsupported_provider_desc = La navigation propre à { $service } sera bientôt ajoutée grâce à la nouvelle couche serveur.
 
 # Additional Keys
-no_genres_found = Aucun Genre Trouvée dans votre librairie
-jump_back_in = Resauter dans
+no_genres_found = Aucun genre trouvé dans votre librairie
+jump_back_in = Recommencer
 by_artist = Par
 by_artist_full = Par { $artist }
 start_listening = Commencer a écouter
 listen_now = En écoute
-no_albums_found = Aucun Albums trouver dans votre librairie.
-no_favorites = Aucun favoris pour l'instant.
-no_tracks_found = Aucune tracks trouvée.
-unknown_artist = Artiste Inconnus.
-unknown_album = Album Inconnus;
-unknown_title = Titre Inconnus.
-unknown_genre = Inconnus.
-no_tracks_in_library = Aucune tracks trouver dans votre librairie.
-no_songs_here = Aucun sons ici.
-syncing_with_server = Syncronisation avec le Serveur.
+no_albums_found = Aucun album trouvés dans votre librairie.
+no_favorites = Aucuns favoris pour l'instant.
+no_tracks_found = Aucune chanson trouvée.
+unknown_artist = Artiste Inconnu.
+unknown_album = Album Inconnu.
+unknown_title = Titre Inconnu.
+unknown_genre = Genre Inconnu.
+no_tracks_in_library = Aucune chanson trouvée dans votre librairie.
+no_songs_here = Aucuns sons ici.
+syncing_with_server = Synchronisation avec le serveur.
 yt_syncing_progress =
     { $count ->
         [one] Synchronisation — { $count } piste chargée
@@ -309,30 +309,30 @@ yt_synced_total =
         [one] { $count } piste aimée synchronisée
        *[other] { $count } pistes aimées synchronisées
     }
-refreshing_everything = Reading everything again
+refreshing_everything = Rafraichissement de tout à nouveau
 refresh = Actualiser
-most_played_tracks = Votre tracks les plus écouter.
-no_more_songs = Plus aucun sons dans la liste.
-server_playlist = Serveur Playlist
+most_played_tracks = Vos chansons les plus écoutées.
+no_more_songs = Plus aucune chanson dans la liste.
+server_playlist = Playlist du Serveur
 folder_playlists = Playlists de dossiers
 shuffle_on = Aléatoire: Activée
 shuffle_off = Aléatoire: Désactivé
 repeat_off = Repeter: Désactivé
 repeat_queue = Répeter: En attente
-repeat_track = Répeter: Track
+repeat_track = Répeter: Chanson
 rescan_library = Rescanner la Librairie
-refresh_music_library = Rafraichir la music librairie
+refresh_music_library = Rafraichir la librairie musicale
 listenbrainz = ListenBrainz
 librefm = Libre.fm
 enable_tracing = Activer le traçage des performances
 tracing_warning = Ajoute une surcharge et agrandit le fichier de trace ; prend effet après un redémarrage.
 export_logs = Exporter les logs
 open_logs_folder = Ouvrir le dossier des logs
-album_art_gradient = Album art gradient
-default_theme = Default
+album_art_gradient = Dégradé de la pochette de l'album
+default_theme = Défaut
 gruvbox_material = Gruvbox Material
-gruvbox_classic = Gruvbox Classic
-gruvbox_dark_soft = Gruvbox Dark Soft
+gruvbox_classic = Gruvbox Classique
+gruvbox_dark_soft = Gruvbox Sombre Doux
 dracula = Dracula
 nord = Nord
 catppuccin_mocha = Catppuccin Mocha
@@ -345,23 +345,23 @@ osmium = Osmium
 kanagawa_dragon = Kanagawa Dragon
 everforest = Everforest
 rosepine = Rosé Pine
-default_light = Default Light
-amoled_black = AMOLED Black
+default_light = Clair par défaut
+amoled_black = AMOLED Noir
 catppuccin_latte = Catppuccin Latte
 rosepine_dawn = Rosé Pine Dawn
 everforest_light = Everforest Light
 ayu_light = Ayu Light
 one_light = One Light
-gruvbox_light_soft = Gruvbox Light Soft
+gruvbox_light_soft = Gruvbox Clair Doux
 
 # Theme Editor
-new_theme = Nouveau Theme
-theme_name = Nom du theme
+new_theme = Nouveau Thème
+theme_name = Nom du thème
 my_custom_theme = Mon thème personnalisé
-theme_group_dynamic = Dynamic
+theme_group_dynamic = Dynamique
 theme_group_dark = Sombre
 theme_group_light = Clair
-theme_group_custom = Custom
+theme_group_custom = Personnalisé
 colors = Couleurs
 preview = Prévisualisation
 save_theme = Sauvegarder le thème
@@ -408,12 +408,12 @@ downloader_needs_ffmpeg = Nécessite ffmpeg
 downloader_status_downloading = { $percent }%
 downloader_status_processing = Traitement en cours...
 downloader_status_completed = Terminé
-downloader_status_failed = Failed
+downloader_status_failed = Raté
 downloader_status_waiting = En attente...
 
 featured_album = Album en vedette
 minimize = Réduire
-restore_window = Restore window
+restore_window = Restaurer la fenêtre
 maximize = Agrandir
 close = Fermer
 mini_player = Mini-lecteur
@@ -431,7 +431,7 @@ eq_preset_flat = Plat
 eq_preset_bass_boost = Amplification des basses
 eq_preset_treble_boost = Amplification des aigus
 eq_preset_vocal_boost = Amplification des voix
-eq_preset_loudness = Loudness
+eq_preset_loudness = Volume
 eq_preset_custom = Personnalisé
 replay_gain = Normalisation du volume
 replay_gain_mode_off = Désactivée
@@ -448,7 +448,7 @@ folder_name = Nom du dossier...
 new_folder = Nouveau dossier
 remove_from_folder = Retirer du dossier
 back_behavior = Comportement du bouton Retour
-back_behavior_rewind = REMBOBINER → PRÉCÉDENT
+back_behavior_rewind = REVENIR AU DÉBUT → PRÉCÉDENT
 back_behavior_always_prev = TOUJOURS PRÉCÉDENT
 folder_playlist = Dossier
 
@@ -485,8 +485,8 @@ customize_sidebar = Personnaliser la barre latérale…
 artist_about = À propos
 interface_sidebar = Barre latérale
 done_editing = Terminé
-reset_section = Reset { $section }
-reset_section_confirm = Put every { $section } setting back to its default?
+reset_section = Réinitialiser { $section }
+reset_section_confirm = Mette chaque paramètre de { $section } à son défaut ?
 reset_home = Réinitialiser
 hide_section = Masquer
 show_section = Afficher
@@ -513,12 +513,12 @@ player_bar_position = Position de la barre du lecteur
 position_bottom = Bas
 position_top = Haut
 
-metadata_read_failed = Could not load track metadata
+metadata_read_failed = Impossible de charger les metadonnées de la chanson
 metadata = Métadonnées
 auto_fetch_covers = Récupérer automatiquement les pochettes
-prefer_local_lyrics = Préférer les paroles locales (.lrc / intégrées, sans repli en ligne)
+prefer_local_lyrics = Préférer les paroles locales (.lrc / intégrées, sans fallback en ligne)
 romanize_lyrics = Romaniser les paroles
-prefer_word_synced_lyrics = Look for word-synced lyrics
+prefer_word_synced_lyrics = Rechercher pour des paroles au mot-pour-mot
 lyrics_depth_blur = Flouter les lignes de paroles selon leur distance par rapport à la ligne active
 lyrics_depth_blur_strength = Intensité du flou des paroles
 lyrics_offset = Décalage des paroles
@@ -535,7 +535,7 @@ radio_selected = Sélection
 radio_top_stations = Stations populaires
 radio_search_results = Résultats de recherche
 radio_powered_by = Propulsé par radio-browser.info
-radio_loading_stations = Chargement des stations… 
+radio_loading_stations = Chargement des stations…
 radio_search_failed = Impossible de joindre radio-browser.info!
 radio_subtitle = Écoutez des stations de radio Internet en direct
 radio_no_stations_match = Aucune station ne correspond à votre recherche
