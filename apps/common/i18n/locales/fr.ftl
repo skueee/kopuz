@@ -966,35 +966,35 @@ interface_sheet_backdrop_artwork = La pochette
 interface_sheet_backdrop_palette = La couleur de la pochette
 interface_sheet_backdrop_solid = Rien
 
-discover_search_hint = Search everything
-discover_clear_search = Clear search
-discover_results_for = Results for "{ $query }"
-discover_no_results_hint = Try fewer words, or switch source and look again.
-discover_show_less = Show less
+discover_search_hint = Recherche n'importe quoi
+discover_clear_search = Effacer la recherche
+discover_results_for = Résultats pour "{ $query }"
+discover_no_results_hint = Essayez moins de mots, ou changez de source et cherchez à nouveau.
+discover_show_less = Afficher moins
 discover_genre_count =
     { $count ->
         [one] { $count } genre
        *[other] { $count } genres
     }
-discover_read_failed = Couldn't load your library: { $error }
-palette_all_results = All results for "{ $query }" in Discover
+discover_read_failed = Impossible de charger votre librairie: { $error }
+palette_all_results = Tous les résultats pour "{ $query }" dans Discover
 palette_suggestions = Suggestions
 
 library_count =
     { $count ->
-        [one] { $count } item
-       *[other] { $count } items
+        [one] { $count } élément
+       *[other] { $count } éléments
     }
-library_filter_placeholder = Filter the library…
-library_chip_downloaded = Downloaded
-library_chip_years = Years
-library_chip_folder = Folder
-library_chip_any = Any
-library_group_by = Group by
-library_group_none = None
-library_group_unknown = Unknown
-library_columns = Columns
-library_column_plays = Plays
+library_filter_placeholder = Filtrer la librairie…
+library_chip_downloaded = Téléchargé
+library_chip_years = Années
+library_chip_folder = Dossier
+library_chip_any = N'importe
+library_group_by = Grouper par
+library_group_none = Aucun
+library_group_unknown = Iconnu
+library_columns = Colonnes
+library_column_plays = Lectures
 library_column_format = Format
 library_column_rating = Note
 rate_stars =
@@ -1003,76 +1003,80 @@ rate_stars =
        *[other] Noter { $count } étoiles
     }
 clear_rating = Effacer la note
-library_column_quality = Quality
-library_density = Row height
-library_density_description = How much room each row is given.
+library_column_quality = Qualitée
+library_density = Hauteur d'une ligne
+library_density_description = La place donnée à une ligne.
 library_density_compact = Compact
 library_density_comfortable = Comfortable
-library_tile_size = Tile size
-library_tile_size_description = How big the tiles in a grid are drawn.
-library_tile_small = Small
-library_tile_medium = Medium
-library_tile_large = Large
-library_default_view = Grids open as
-library_default_view_description = Whether albums, artists and playlists start as tiles or as rows.
+library_tile_size = Taille des tuiles
+library_tile_size_description = La taille des tuiles dans une grille.
+library_tile_small = Petit
+library_tile_medium = Moyen
+library_tile_large = Grand
+library_default_view = La grille s'ouvre quand
+library_default_view_description = Si les albums, artistes et playlists commencent comme tuiles ou comme colonnes.
 library_artist_tracks =
     { $count ->
-        [one] { $count } track
-       *[other] { $count } tracks
+        [one] { $count } musique
+       *[other] { $count } musiques
     }
-library_selected = { $count } selected
-library_whole_selection = Everything that matches
-settings_read_failed = Could not load this section
-library_read_failed = Could not read the library
-library_no_matches = Nothing matches those filters
-library_no_matches_detail = Take a chip off, or change what you typed.
-library_empty_signed_out = Sign in to see this library
-library_sign_in = Sign in
-library_empty_no_folder = No music folder yet
-library_empty_no_folder_detail = Point Kopuz at a folder and it will scan what is in it.
-library_add_folder = Add a music folder
-library_empty_not_synced = Nothing here yet
-library_empty_not_synced_detail = Pull the library from the server to fill it.
-interface_library = Library
-playlist_empty = This playlist is empty
-playlist_empty_detail = Add tracks to it from anywhere in the library.
+library_selected =
+    { $count ->
+        [one] { $count } sélectioné
+        *[other] { $count } sélectionés
+    }
+library_whole_selection = Tout ece qui corresponds
+settings_read_failed = Impossible de charger cette sélection
+library_read_failed = Impossible de lire la librairie
+library_no_matches = Rien ne corresponds à ces filtres
+library_no_matches_detail = Enlevez un filtre, ou changez ce que vous avez écrit.
+library_empty_signed_out = Connectez-vous pour voir cette librairie
+library_sign_in = Se connecter
+library_empty_no_folder = Pas encore de dossiers de musique
+library_empty_no_folder_detail = Pointez Kopuz vers un dossier et il va scanner ce qu'il y a dedans.
+library_add_folder = Ajoutez un dossier de musique
+library_empty_not_synced = Rien pour l'instant
+library_empty_not_synced_detail = Téléchargez la librairie du serveur pour la remplit.
+interface_library = Librairie
+playlist_empty = Cette playlist est vide
+playlist_empty_detail = Ajoutez des morceaux dedans depuis n'importer où dans votre librairie.
 
-home_continue = Continue
-home_queue_left = { $count } left
-recently_played = Recently played
+home_continue = Continuer
+home_queue_left = { $count } restant
+recently_played = Joué récemment
 
-shortcuts_playback = Playback
-shortcuts_queue = Queue
+shortcuts_playback = Lecture
+shortcuts_queue = File d'attente
 shortcuts_app = App
-shortcuts_editor_hint = Choose a shortcut to change it, then press the keys you want. Escape cancels.
-shortcuts_recording = Press a key…
-shortcuts_unbound = Not bound
-shortcuts_conflict = { $key } is already { $command }.
-theme_unsaved_title = Unsaved theme changes
-theme_unsaved_body = Switching themes now throws away the colours you changed.
-discard_changes = Discard
+shortcuts_editor_hint = Choissiez un raccourci à changer, puis appuyer sur les touches que vous souhaitez. Escape annule.
+shortcuts_recording = Appuyez sur une touche…
+shortcuts_unbound = Pas assigné
+shortcuts_conflict = { $key } est déjà { $command }.
+theme_unsaved_title = Changements du thème non-sauvegardés
+theme_unsaved_body = Changer de thème maintenant va faire oublier les couleurs que vous avez séléctionné.
+discard_changes = Annuler
 
-downloader_add_url = Add a URL…
-downloader_url_title = Download from a URL
-downloader_history = URL downloads
+downloader_add_url = Ajouter une URL…
+downloader_url_title = Télécharger d'une URL
+downloader_history = Téléchargements d'URL
 
 home_plays =
     { $count ->
-        [one] { $count } play
-       *[other] { $count } plays
+        [one] { $count } lecture
+       *[other] { $count } lectures
     }
 
-interface_ambient = Ambient light
-interface_ambient_description = Let the current cover cast its colour across the window.
-interface_ambient_glow = Glow
+interface_ambient = Lumière ambiente
+interface_ambient_description = Faire que la pochette fasse passer ses couleurs sur toute la fenêtre.
+interface_ambient_glow = GLow
 interface_ambient_off = Off
-interface_ambient_full = Whole window
+interface_ambient_full = Fenêtre entière
 
-daemon_older = The background service is older than this app. Update it or restart it.
-daemon_newer = Kopuz was updated while it was open. Restart it to finish updating.
+daemon_older = Le service d'arrière plan est plus vieux que l'application. Updatez le ou remémarrez le.
+daemon_newer = Kopuz a été mis à jour pendant son utilisation. Redémarrez le pour finir la mise à jour.
 
-sign_in_with_webview = Sign in within Kopuz
-webview_sign_in_help = Sign-in opens inside Kopuz. Close the sign-in window to cancel.
+sign_in_with_webview = Se connecter dans Kopuz
+webview_sign_in_help = La connexion s'ouvre dans Kopuz. Fermez la fenêtre de connexion pour annuler.
 
 settings_group_playback = Lecture
 settings_group_services = Services
@@ -1083,34 +1087,34 @@ settings_group_output = Sortie
 settings_group_loudness = Volume
 browse = Parcourir
 
-clippsly_help = Create an App Password at clippsly.app, then sign in with your Clippsly username and that App Password. Storage limits are set by your Clippsly account.
-cloud_storage_usage = Cloud storage: { $used } of { $total } used
-upload_music = Upload music
-uploading_music = Uploading { $name }…
+clippsly_help = Créez un mot de passe d'application à clippsly.app, puis connectez vous avec votre nom d'utilisateur Clippsly et ce mot de passe d'application. Les limites de stockage sont définies par votre compte Clippsly.
+cloud_storage_usage = Stockage Cloud: { $used } de { $total } utilisé
+upload_music = Upload la musique
+uploading_music = Upload de { $name }…
 music_uploaded =
     { $count ->
-        [one] Uploaded { $count } file.
-       *[other] Uploaded { $count } files.
+        [one] Uploadé { $count } fichier.
+       *[other] Uploadé { $count } fichiers.
     }
-music_upload_too_large = Audio files must be no larger than 500 MiB.
-upload_tags_hint = Title, artist, genre and cover come from each file's tags. A file can be up to 500 MiB.
-upload_drop_hint = Drop audio files here
-upload_choose_files = Choose files
-upload_album_from_tags = From each file's tags
-upload_album_new = New album…
-upload_album_artist_hint = From the first file's tags
-upload_album_too_large = An album can be no larger than 500 MiB in one upload.
-upload_done = Uploaded
+music_upload_too_large = Les fichiers audio ne peuvent pas être plus large que 500 MiB.
+upload_tags_hint = Le titre, l'aritste, le genre et la pochette vient de chaque tag des fichiers. Un fichier ne peut aller que jusqu'à 500 MiB.
+upload_drop_hint = Déposez des fichiers audio ici
+upload_choose_files = Choisir des fichiers
+upload_album_from_tags = Des tags de chaque fichiers
+upload_album_new = Nouvel album…
+upload_album_artist_hint = Des tags du premier fichier
+upload_album_too_large = Un album ne peut pas être plus gros que 500 MiB en un upload.
+upload_done = Uploadé
 upload_start =
     { $count ->
-        [one] Upload { $count } file
-       *[other] Upload { $count } files
+        [one] Upload de { $count } fichier
+       *[other] Upload de { $count } fichiers
     }
-cloud_storage_loading = Loading storage usage…
+cloud_storage_loading = Chargemet de l'usage du stockage…
 
-smb_url_placeholder = smb://nas/Music
-smb_help = Connect to an SMB 2/3 share or subfolder, then sign in with your NAS account. Domain accounts can use DOMAIN\username. Files are read without mounting the share.
-invalid_smb_url = Enter smb://host/share or smb://host/share/folder, without credentials in the URL.
+smb_url_placeholder = smb://nas/Musique
+smb_help = Connectez vous dans un share ou sous-dossier de serveur SMB 2/3, puis connectez vous avec le compte de votre NAS. Les comptes de domaine peuvent utiliser DOMAIN\username. Les fichiers sont lu sans monter le partage.
+invalid_smb_url = Entrez smb://host/share ou smb://host/share/folder, sans mot de passe ni nom d'utilisateur dans URL.
 
 browser_sessions_heading = Déjà connecté
 browser_sessions_checking = Vérification de vos navigateurs…
@@ -1145,11 +1149,11 @@ connection_step_passed = Réussi
 connection_step_failed = Échec
 connection_step_skipped = Ignoré
 
-sync_interval = Sync and rescan every
-sync_interval_never = Never
+sync_interval = Synchroniser et rescanner tous les
+sync_interval_never = Jamais
 sync_interval_minutes = { $count } min
 sync_interval_hours = { $count } h
-sync_interval_days = { $count } d
+sync_interval_days = { $count } j
 
 error_setting_locked = A managed settings file pins this setting, so it cannot be changed here.
 error_connect_not_offered = This integration does not connect that way.
